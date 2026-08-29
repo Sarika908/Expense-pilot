@@ -1,0 +1,24 @@
+{
+  "income": [
+    {
+      "id": "b4d1cf1a-5a8c-4bce-a64a-4729047b62fd",
+      "date": "2026-08-29",
+      "source": "Monthly salary",
+      "amount": 50000,
+      "note": ""
+    }
+  ],
+  "expenses": [],
+  "dues": [
+    {
+      "id": "fde94f8e-f89d-4efc-bc08-4f7d26898abb",
+      "name": "Home load",
+      "type": "Loan",
+      "amount": 3000,
+      "dueDate": "2026-08-31",
+      "reminderDays": 3,
+      "recurring": true,
+      "lastReminded": "2026-08-29"
+    }
+  ]
+}

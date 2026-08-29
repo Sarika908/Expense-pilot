@@ -1,0 +1,46 @@
+{
+  "income": [
+    {
+      "id": "620b9246-e13b-4617-939d-9d32ea1554d8",
+      "date": "2026-08-28",
+      "source": "Monthly salary",
+      "amount": 100000,
+      "note": ""
+    }
+  ],
+  "expenses": [
+    {
+      "id": "ea8f80d7-ac98-4cd5-bcf2-651c63b36be5",
+      "date": "2026-08-28",
+      "category": "Clothes",
+      "payee": "Pothys",
+      "amount": 2000,
+      "note": ""
+    },
+    {
+      "id": "1f7984ef-74f0-4c61-84f7-950bcd70aa68",
+      "date": "2026-08-28",
+      "category": "Medical",
+      "payee": "Apollo",
+      "amount": 500,
+      "note": ""
+    },
+    {
+      "id": "def18ab6-b40d-4a97-8a2d-e985b85a5f76",
+      "date": "2026-08-28",
+      "category": "Loan EMI",
+      "payee": "Home loan",
+      "amount": 5000,
+      "note": "Marked paid from Loans & Fees"
+    },
+    {
+      "id": "c27cfca8-4de9-42f4-a10a-ef52cbd57b87",
+      "date": "2026-08-28",
+      "category": "Transport",
+      "payee": "Bus",
+      "amount": 1000,
+      "note": ""
+    }
+  ],
+  "dues": []
+}

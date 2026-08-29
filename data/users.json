@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3a659061-44da-4f1f-94ee-9c36df86cd3b",
+    "name": "Sarika",
+    "email": "sarikasaravanan908@gmail.com",
+    "passwordHash": "$2a$10$AnMrk24FwMQvwwBcee9Sf.icXbW4GCbAFbX9YmwJi.AA7w9je.dhK",
+    "createdAt": "2026-08-28T08:14:54.161Z"
+  },
+  {
+    "id": "54b17de0-f8e8-4f21-acc7-a2c1a2b7c4c2",
+    "name": "Kutty",
+    "email": "demooadmin@gmail.com",
+    "passwordHash": "$2a$10$zdwiKw/WSG5BItgAGIhzS.wQR1Czgyj4YzgP0B0uk0JFfGqD8ZBD2",
+    "createdAt": "2026-08-29T14:07:11.046Z"
+  }
+]
